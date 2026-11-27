@@ -1,0 +1,15 @@
+# Android Studio and IntelliJ
+.idea/
+*.iml
+
+# Gradle build and local state
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
